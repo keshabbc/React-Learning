@@ -1,8 +1,11 @@
+
 function Button() {
   return (
-    <button onClick={() => alert("Hello React!")}>
-      Click Me
-    </button>
+    <div className="buttons">
+      <button>Our Courts</button>
+      <button>Tournaments</button>
+      <button>Book Now</button>
+    </div>
   );
 }
 
