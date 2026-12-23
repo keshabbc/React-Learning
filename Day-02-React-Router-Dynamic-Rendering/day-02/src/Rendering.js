@@ -8,3 +8,4 @@ export default function Rendering() {
     </div>
   )
 }
+

@@ -215,7 +215,7 @@ export default function Product() {
             <br></br>
             Rs. {product.price}  
           </h3>
-
+          
           <p className="product-description">
             {product.description}
           </p>
