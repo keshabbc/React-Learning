@@ -1,5 +1,7 @@
 import React from 'react';
-import Product from './products.js';
+import Product from './Product.js';
+import DetailPage from './DetailPage.js';
+import Rendering from './Rendering.js';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
 export default function App() {
@@ -8,6 +10,8 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Product />} />
         <Route path="/home" element={<Product />} />
+        <Route path='/detail-page' element={<DetailPage />} />
+          <Route path='/render' element={<Rendering />} />
       </Routes>
     </BrowserRouter>
   );
