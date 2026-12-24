@@ -1,0 +1,49 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  width: 100%;
+  min-height: 80px;
+  padding: 12px 5%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.logo img {
+  width: 100px;
+  height: 60px;
+  object-fit: cover;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navbar a {
+  position: relative;
+  color: #0e0101;
+  text-decoration: none;
+  font-size: 25px;
+  font-weight: 600;
+  padding: 10px 0;
+  transition: color 0.3s ease;
+}
+.navbar a:hover {
+    color: green;
+}
+.profile img {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+}
